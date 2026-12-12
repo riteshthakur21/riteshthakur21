@@ -70,6 +70,10 @@
 
 ---
 
+### **invoice reminder** 
+
+---
+
 ### 🤖 rites-AI — [GitHub Repo](https://github.com/riteshthakur21/rites-AI)
 > A Vector Database built from scratch in **C++** with a web UI. Implements **HNSW**, **KD-Tree**, and **Brute Force** search algorithms side-by-side — plus a full **RAG pipeline** powered by a local LLM via Ollama.
 
