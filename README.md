@@ -23,7 +23,7 @@
   <a href="https://riteshraj.vercel.app/">
     <img src="https://img.shields.io/badge/%20portfolio-6C47FF?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=riteshthakur21&label=Profile+Views&color=00d9ff&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=riteshthakur21&label=Profile+Views&color=00d9ff&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 <details>
