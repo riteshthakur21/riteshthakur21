@@ -54,7 +54,7 @@
 ## 🚀 Featured Projects
 
 ### 🛡️ Xavier Alumni Connect — [Live Demo](https://xavier-alumni-connect.vercel.app/)
-> Full-stack alumni management & networking platform with onboarding, admin verification, real-time chat, events, jobs, and CSV exports.
+> Full-stack alumni management & networking platform with onboarding, admin verification, real-time chat, events, jobs, and CSV exports
 
 ![Next.js](https://img.shields.io/badge/Next.js_14-000000?style=flat&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
