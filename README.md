@@ -108,7 +108,7 @@
 ---
 
 ### 🤖 Bhai AI — Personal AI Assistant
-> WhatsApp + Voice + Desktop automation AI assistant. v1 in Node.js (Groq LLaMA 3.3, whatsapp-web.js, DuckDuckGo search), v2 in Python (voice control, Groq Vision, desktop automation).
+> WhatsApp + Voice + Desktop automation AI assistant. v1 in Node.js (Groq LLaMA 3.3, whatsapp-web.js, DuckDuckGo search), v2 in Python (voice control, Groq Vision, desktop automation)
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
